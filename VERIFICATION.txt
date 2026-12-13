@@ -1,0 +1,36 @@
+VERIFIED IN BUILD ENVIRONMENT
+Training log:
+Train=480 validation=120 test=160; duplicate images skipped=0, label conflicts among skipped=0
+Epoch 01: train loss=1.3901 acc=0.260; val loss=1.3841 acc=0.250
+Epoch 02: train loss=1.2253 acc=0.537; val loss=1.0549 acc=0.900
+Epoch 03: train loss=0.5600 acc=0.873; val loss=0.3098 acc=0.892
+Epoch 04: train loss=0.2031 acc=0.950; val loss=0.0705 acc=0.975
+Epoch 05: train loss=0.0935 acc=0.977; val loss=0.0459 acc=0.975
+Epoch 06: train loss=0.0745 acc=0.983; val loss=0.0444 acc=0.983
+Epoch 07: train loss=0.0662 acc=0.973; val loss=0.0383 acc=0.983
+Epoch 08: train loss=0.0801 acc=0.969; val loss=0.0472 acc=0.983
+Epoch 09: train loss=0.0710 acc=0.981; val loss=0.0168 acc=1.000
+Epoch 10: train loss=0.0550 acc=0.979; val loss=0.0190 acc=1.000
+Best checkpoint: /mnt/data/brain_tumor_dl/artifacts/synthetic/model.pt
+
+Unit test results:
+......                                                                   [100%]
+6 passed in 2.47s
+
+CLI inference:
+{
+  "dataset": "synthetic",
+  "class": "glioma",
+  "scores": {
+    "glioma": 0.9999433755874634,
+    "meningioma": 5.383845928008668e-05,
+    "notumor": 2.7407602374296403e-06,
+    "pituitary": 1.4836407926863138e-12
+  },
+  "warning": "Research only; not clinical diagnosis."
+}
+
+Python compileall: completed successfully.
+Real data: Kaggle DNS resolution failed; real training and live downloader not verified.
+Streamlit: unavailable; browser not tested. Syntax checked.
+All metrics are synthetic-only. No clinical validation.
